@@ -1,73 +1,64 @@
 # Ansh Patel — Portfolio
 
-Personal portfolio site built with plain HTML, CSS, and JavaScript — no build step, no framework, deploys free on GitHub Pages.
+**Live site:** [anshpatel4204.github.io](https://anshpatel4204.github.io/)
 
-## Structure
+Personal portfolio for Ansh Patel — Software Developer at Silmates Private Limited, working across database, backend, and Qt/QML frontend layers on medical-device software, and expanding into cybersecurity. Built with plain HTML, CSS, and JavaScript — no build step, no framework, no dependencies to install.
+
+## Overview
+
+The site covers:
+
+- **About** — background and current focus areas
+- **Skills** — programming, frontend, embedded/desktop, database, cybersecurity, tools
+- **Experience** — work history and education timeline, including SSC/HSC through MCA
+- **Projects** — featured company work at Silmates plus personal and academic projects, with filterable categories (Web / IoT / Academic)
+- **Certifications** — verified Coursera / IBM credentials
+- **Contact** — email, phone, LinkedIn, GitHub, with one-click copy
+
+### Features
+
+- Scroll-triggered reveal animations with staggered card entrances
+- Animated stat counters in the hero section
+- Scroll progress indicator
+- Filterable project grid
+- Subtle tilt effect on featured project cards
+- Copy-to-clipboard on contact details
+- Fully responsive, mobile-friendly layout
+- Zero external JS frameworks — vanilla HTML/CSS/JS only
+
+## Project structure
 
 ```
-Portfolio/
+anshpatel4204.github.io/
 ├── index.html
 ├── css/
 │   └── style.css
 ├── js/
 │   └── main.js
 ├── assets/
-│   ├── img/          # hero, about, avatar images
-│   └── files/         # downloadable resume PDF
+│   ├── img/            # hero, about, avatar images
+│   └── files/           # downloadable resume PDF
 └── README.md
 ```
 
-## Run locally
+## Running locally
 
-No build tools needed. Either:
-
-- Open `index.html` directly in a browser, or
-- Serve it locally for a cleaner experience:
-  ```bash
-  python -m http.server 8000
-  # then visit http://localhost:8000
-  ```
-
-## Deploy to GitHub Pages (free)
-
-Repo: **ap4204/ap4204.github.io** → a repo named `<username>.github.io` is
-treated specially by GitHub Pages and publishes straight to the root URL:
-`https://ap4204.github.io/` (no `/portfolio/` suffix).
-
-The repo already exists on GitHub (created and renamed to `ap4204.github.io`).
-
-### 1. Commit any pending changes
-Open a terminal in this folder (`D:\Ansh\Files\Portfolio`) and check status:
+No build tools required.
 
 ```bash
-git status
-git add .
-git commit -m "Update portfolio"
+# Option 1 — just open it
+open index.html   # or double-click the file
+
+# Option 2 — serve it locally
+python -m http.server 8000
+# then visit http://localhost:8000
 ```
 
-### 2. Push this folder to GitHub
+## Deployment
 
-```bash
-git branch -M main
-git remote add origin https://github.com/ap4204/ap4204.github.io.git
-git push -u origin main
-```
+This repository is named `anshpatel4204.github.io` — a name GitHub Pages treats specially: any repo matching `<username>.github.io` publishes automatically to the clean root URL `https://anshpatel4204.github.io/`, with no extra configuration needed once you push to `main`.
 
-If a remote named `origin` already exists, use `git remote set-url origin https://github.com/ap4204/ap4204.github.io.git` instead.
-
-### 3. Enable GitHub Pages
-For a `<username>.github.io` repo, Pages is usually already on automatically once you push to `main`. If it isn't live within a few minutes:
-1. On GitHub, go to the repo → **Settings** → **Pages**.
-2. Under "Build and deployment", set **Source** to `Deploy from a branch`.
-3. Set **Branch** to `main` and folder to `/ (root)`.
-4. Click **Save**.
-
-The site will be live at:
-
-**https://ap4204.github.io/**
-
-### 4. Future updates
-Whenever you change the site:
+**To publish changes:**
 
 ```bash
 git add .
@@ -75,10 +66,19 @@ git commit -m "Update portfolio"
 git push
 ```
 
-GitHub Pages redeploys automatically on every push to `main`.
+GitHub Pages redeploys automatically within a minute or two of every push to `main`.
+
+**If Pages isn't enabled yet:** go to the repo → **Settings** → **Pages** → set **Source** to `Deploy from a branch`, **Branch** to `main`, folder to `/ (root)` → **Save**.
+
+**Custom domain (optional):** add a `CNAME` file to the repo root containing your domain, then configure DNS per [GitHub's custom domain docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
 
 ## Notes
 
-- All asset paths are relative, so the site works whether it's hosted at the domain root or under `/portfolio/`.
-- The resume PDF is served from `assets/files/Ansh_Patel_Resume.pdf` — replace this file any time you update your resume, keeping the same filename so the "resume" link in the nav keeps working.
-- To use a custom domain instead of `github.io`, add a `CNAME` file to the repo root with your domain, and configure DNS per [GitHub's custom domain docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
+- All asset paths are relative, so the site renders correctly regardless of where it's hosted.
+- The résumé is served from `assets/files/Ansh_Patel_Resume.pdf` — replace this file (keeping the same name) any time it's updated, so the "resume" link in the nav keeps working.
+
+## Contact
+
+- Email: [anshpatel4204@gmail.com](mailto:anshpatel4204@gmail.com)
+- LinkedIn: [ansh-patel-70a95122a](https://www.linkedin.com/in/ansh-patel-70a95122a/)
+- GitHub: [@anshpatel4204](https://github.com/anshpatel4204)
