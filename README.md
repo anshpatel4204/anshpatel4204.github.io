@@ -75,7 +75,7 @@ GitHub Pages redeploys automatically within a minute or two of every push to `ma
 ## Notes
 
 - All asset paths are relative, so the site renders correctly regardless of where it's hosted.
-- The résumé is served from `assets/files/Ansh_Patel_Resume.pdf` — replace this file (keeping the same name) any time it's updated, so the "resume" link in the nav keeps working.
+- The résumé is served from `assets/files/Ansh Patel.pdf` — replace this file (keeping the same name) any time it's updated, so the "resume" link in the nav keeps working.
 
 ## Contact
 
