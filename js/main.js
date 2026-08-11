@@ -38,7 +38,7 @@ sections.forEach(section => observer.observe(section));
 const roles = [
   'Software Developer',
   'Full-Stack Engineer',
-  'Medical Device Software',
+  'Medical Device',
   'Cybersecurity Enthusiast'
 ];
 const typedEl = document.getElementById('typedRole');
