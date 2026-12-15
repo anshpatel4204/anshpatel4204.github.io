@@ -2,17 +2,18 @@
 
 **Live site:** [anshpatel4204.github.io](https://anshpatel4204.github.io/)
 
-Personal portfolio for Ansh Patel — Software Developer at Silmates Private Limited, working across database, backend, and Qt/QML frontend layers on medical-device software, and expanding into cybersecurity. Built with plain HTML, CSS, and JavaScript — no build step, no framework, no dependencies to install.
+Personal portfolio for Ansh Patel — Software Developer at Silmates Private Limited, working across database, backend, and Qt/QML frontend layers on medical-device software, and an MCA student specializing in cybersecurity (VAPT). Built with plain HTML, CSS, and JavaScript — no build step, no framework, no dependencies to install.
 
 ## Overview
 
 The site covers:
 
 - **About** — background and current focus areas
-- **Skills** — programming, frontend, embedded/desktop, database, cybersecurity, tools
+- **Skills** — cybersecurity, security tools, hands-on practice, programming, frontend and mobile, backend, desktop/embedded, database, tools
 - **Experience** — work history and education timeline, including SSC/HSC through MCA
-- **Projects** — featured company work at Silmates plus personal and academic projects, with filterable categories (Web / IoT / Academic)
+- **Projects** — featured security projects, company work at Silmates, plus personal and academic projects with filterable categories (Security / Web / Mobile / IoT / Academic)
 - **Certifications** — verified Coursera / IBM credentials
+- **Resume** — two PDFs: VAPT / Security Analyst and Software Developer
 - **Contact** — email, phone, LinkedIn, GitHub, with one-click copy
 
 ### Features
@@ -23,6 +24,8 @@ The site covers:
 - Filterable project grid
 - Subtle tilt effect on featured project cards
 - Copy-to-clipboard on contact details
+- Link preview image and structured data for sharing and search
+- Content stays readable with JavaScript turned off
 - Fully responsive, mobile-friendly layout
 - Zero external JS frameworks — vanilla HTML/CSS/JS only
 
@@ -31,13 +34,16 @@ The site covers:
 ```
 anshpatel4204.github.io/
 ├── index.html
+├── 404.html            # custom "page not found"
+├── robots.txt
+├── sitemap.xml
 ├── css/
 │   └── style.css
 ├── js/
 │   └── main.js
 ├── assets/
-│   ├── img/            # hero, about, avatar images
-│   └── files/           # downloadable resume PDF
+│   ├── img/            # photos, favicons, link preview image (og-image.jpg)
+│   └── files/          # downloadable resume PDFs
 └── README.md
 ```
 
@@ -74,8 +80,9 @@ GitHub Pages redeploys automatically within a minute or two of every push to `ma
 
 ## Notes
 
-- All asset paths are relative, so the site renders correctly regardless of where it's hosted.
-- The résumé is served from `assets/files/Ansh_Patel.pdf` — replace this file (keeping the same name) any time it's updated, so the "resume" link in the nav keeps working.
+- Asset paths in `index.html` are relative. `404.html` uses root paths (`/css/...`) because GitHub Pages serves it at any missing URL.
+- Resumes: `assets/files/Ansh_Patel.pdf` (VAPT) and `assets/files/Ansh_Patel_Software_Developer.pdf` (developer). Replace a file and keep its name, so the links keep working.
+- Adding a project: copy an `<article class="project-card">` block in `index.html`, set `data-category`, and raise the project count (`data-count` and the number inside it) in the hero.
 
 ## Contact
 

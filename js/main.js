@@ -38,8 +38,8 @@ sections.forEach(section => observer.observe(section));
 const roles = [
   'Software Developer',
   'Full-Stack Engineer',
-  'Medical Device',
-  'Cybersecurity Enthusiast'
+  'Medical-Device Software',
+  'Cybersecurity & VAPT'
 ];
 const typedEl = document.getElementById('typedRole');
 let roleIndex = 0;
@@ -126,13 +126,14 @@ const statEls = document.querySelectorAll('.stat-num');
 
 function animateCount(el) {
   const target = parseInt(el.getAttribute('data-count'), 10) || 0;
+  const suffix = el.getAttribute('data-suffix') || '';
   const duration = 900;
   const start = performance.now();
 
   function step(now) {
     const progress = Math.min((now - start) / duration, 1);
     const eased = 1 - Math.pow(1 - progress, 3);
-    el.textContent = Math.round(eased * target);
+    el.textContent = Math.round(eased * target) + suffix;
     if (progress < 1) requestAnimationFrame(step);
   }
   requestAnimationFrame(step);
